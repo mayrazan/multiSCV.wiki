@@ -1,10 +1,10 @@
 MultiSCV
 
 ## Gerenciamento e Controle
-* [Reuniões](Reuniões)
+* [Reuniões](https://trello.com/b/zXtdNJKl/ads-app-reuni%C3%B5es)
 * [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
-* Trello
+* [Trello](https://trello.com/b/1J24xdAD/multiscv)
 * Relatório Final do Projeto
 
 ## Elicitação de Requisitos
