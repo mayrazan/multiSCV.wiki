@@ -23,6 +23,7 @@ MultiSCV
 
 ## Implementação
 * [Commits](https://github.com/mayrazan/multiSCV/commits/main)
+* [Acompanhamento do projeto](https://github.com/mayrazan/multiSCV/projects/1)
 
 ## Implantação
 * Aplicação em Produção
