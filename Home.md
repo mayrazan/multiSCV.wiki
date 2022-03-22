@@ -28,3 +28,7 @@ MultiSCV
 * Guia de Implantação no Heroku
 * Manuel do Usuário
 * Vídeo de demonstração de uso básico
+
+## Apresentação Final
+* PITCH
+* SLIDES
