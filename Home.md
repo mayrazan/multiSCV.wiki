@@ -15,7 +15,7 @@ MultiSCV
 * Planilha de Rastreabilidade de Produtos
 
 ## Análise de Requisitos
-* Lista de Requisitos Funcionais e Não-Funcionais
+* [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/edit?usp=sharing)
 * Atributos de Qualidade
 * Diagramas UML
 * Protótipos de tela
