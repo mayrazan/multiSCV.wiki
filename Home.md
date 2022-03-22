@@ -5,6 +5,7 @@ MultiSCV
 * [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
 * [Trello](https://trello.com/b/1J24xdAD/multiscv)
+* CANVAS
 * Relatório Final do Projeto
 
 ## Elicitação de Requisitos
