@@ -4,6 +4,7 @@ MultiSCV
 * [Reuniões](Reuniões)
 * [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
+* Trello
 * Relatório Final do Projeto
 
 ## Elicitação de Requisitos
