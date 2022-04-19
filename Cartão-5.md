@@ -1,21 +1,17 @@
 ## Frente
 
 COMO UM
-________________________________
+Administrador
 
 EU QUERO 
-________________________________
-________________________________
+Hospedar meu aplicativo
 
 PARA PODER
-________________________________
-________________________________
-________________________________
+Poder estar acessível em qualquer celular android
 
 
 ## Verso
 
 CRITÉRIOS DE ACEITAÇÃO (casos de teste)
-________________________________
-________________________________
-________________________________
+* Somente estará disponível em celulares android
+* Ir até a playstore e baixar o app
