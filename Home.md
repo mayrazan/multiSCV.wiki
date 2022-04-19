@@ -33,5 +33,5 @@ MultiSCV
 * Vídeo de demonstração de uso básico
 
 ## Apresentação Final
-* PITCH
+* [PITCH](https://docs.google.com/presentation/d/11gtUyWk4g9a7WiK_qUXdrjsMjgL4q6rXwm3WyCvVZ_k/edit?usp=sharing)
 * SLIDES
