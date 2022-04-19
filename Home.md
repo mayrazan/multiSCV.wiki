@@ -6,7 +6,7 @@ MultiSCV
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
 * [Trello](https://trello.com/invite/b/1J24xdAD/18370fb2efff8693a043dabcf41e2f75/multiscv)
 * [CANVAS](https://drive.google.com/file/d/1sjpX608kae_o40BiHfIc8_dRVlJ7aITl/view?usp=sharing)
-* Relatório Final do Projeto
+* [Relatório Final do Projeto](https://docs.google.com/document/d/1WF-OsR9FUfZWrq5fyYRA1B4Gt18_f1HT/view?usp=sharing&ouid=107192865702612250011&rtpof=true&sd=true)
 
 ## Elicitação de Requisitos
 * [Brainstorm](Brainstorming)
@@ -15,7 +15,7 @@ MultiSCV
 * Planilha de Rastreabilidade de Produtos
 
 ## Análise de Requisitos
-* [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/edit?usp=sharing)
+* [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/view?usp=sharing)
 * Atributos de Qualidade
 * Diagramas UML
 * Protótipos de tela
@@ -33,5 +33,5 @@ MultiSCV
 * Vídeo de demonstração de uso básico
 
 ## Apresentação Final
-* [PITCH](https://docs.google.com/presentation/d/11gtUyWk4g9a7WiK_qUXdrjsMjgL4q6rXwm3WyCvVZ_k/edit?usp=sharing)
+* [PITCH](https://docs.google.com/presentation/d/11gtUyWk4g9a7WiK_qUXdrjsMjgL4q6rXwm3WyCvVZ_k/view?usp=sharing)
 * SLIDES
