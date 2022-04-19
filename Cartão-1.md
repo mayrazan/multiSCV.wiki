@@ -7,7 +7,7 @@ EU QUERO
 Pesquisar as cidades atendidas
 
 PARA PODER
-Poder enviar as mercadorias para o lugar certo
+enviar as mercadorias para o lugar certo
 
 ## Verso
 CRITÉRIOS DE ACEITAÇÃO (casos de teste)
