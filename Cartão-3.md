@@ -1,21 +1,16 @@
 ## Frente
 
 COMO UM
-________________________________
+Funcionário
 
 EU QUERO 
-________________________________
-________________________________
+Pesquisar as cidades atendidas por voz
 
 PARA PODER
-________________________________
-________________________________
-________________________________
+agilizar a busca
 
 
 ## Verso
 
 CRITÉRIOS DE ACEITAÇÃO (casos de teste)
-________________________________
-________________________________
-________________________________
+* Ao clicar no microfone deve estar disponível a busca por voz
