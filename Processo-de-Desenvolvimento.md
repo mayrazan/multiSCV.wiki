@@ -1,4 +1,4 @@
-ATIVIDADES:
+# ATIVIDADES
 
 ### Elicitação de Requisitos
 
