@@ -17,14 +17,14 @@ MultiSCV
 ## Análise de Requisitos
 * [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/view?usp=sharing)
 * [Atributos de Qualidade](https://docs.google.com/document/d/1zQLpRcqeOD7dNURN6nOZaMNPEtHlhI27PN25QaOyx-Q/view?usp=sharing)
-* Diagramas UML
-* Protótipos de tela
+* [Diagramas UML](https://github.com/mayrazan/multiSCV/tree/main/diagramas)
+* [Protótipos de tela](https://github.com/mayrazan/multiSCV/tree/main/prototipos)
 * [Issues](https://github.com/mayrazan/multiSCV/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Implementação
 * [Commits](https://github.com/mayrazan/multiSCV/commits/main)
 * [Acompanhamento do projeto](https://github.com/mayrazan/multiSCV/projects/1)
-* [Código fonte (blocos)]()
+* [Código fonte (blocos)](https://github.com/mayrazan/multiSCV/tree/main/codigo-blocos)
 
 ## Implantação
 * Aplicação em Produção
