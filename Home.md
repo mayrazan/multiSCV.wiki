@@ -16,7 +16,7 @@ MultiSCV
 
 ## Análise de Requisitos
 * [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/view?usp=sharing)
-* Atributos de Qualidade
+* [Atributos de Qualidade](https://docs.google.com/document/d/1zQLpRcqeOD7dNURN6nOZaMNPEtHlhI27PN25QaOyx-Q/view?usp=sharing)
 * Diagramas UML
 * Protótipos de tela
 * [Issues](https://github.com/mayrazan/multiSCV/issues?q=is%3Aissue+is%3Aclosed)
