@@ -12,7 +12,7 @@ MultiSCV
 * [Brainstorm](Brainstorming)
 * [Template para User Story Cards](Template-Story-Card)
 * [User Story Cards](User-Story-Cards)
-* Planilha de Rastreabilidade de Produtos
+* [Planilha de Rastreabilidade de Produtos](https://docs.google.com/spreadsheets/d/1F6C9pRZl6Lm2aPKhzK-FpXrr9Lv937pOoO7QWG8rpi8/view?usp=sharing)
 
 ## Análise de Requisitos
 * [Lista de Requisitos Funcionais e Não-Funcionais](https://docs.google.com/spreadsheets/d/1UMtIdqtbEMDvEG2ZN4mEvtd0Jtrz6fNBQW8OKAfKuFk/view?usp=sharing)
