@@ -1,10 +1,10 @@
 MultiSCV
 
 ## Gerenciamento e Controle
-* [Reuniões](https://trello.com/b/zXtdNJKl/ads-app-reuni%C3%B5es)
+* [Reuniões](https://trello.com/invite/b/zXtdNJKl/77c943c76ca538482b501c94afd09b72/ads-app-reunioes)
 * [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
-* [Trello](https://trello.com/b/1J24xdAD/multiscv)
+* [Trello](https://trello.com/invite/b/1J24xdAD/18370fb2efff8693a043dabcf41e2f75/multiscv)
 * CANVAS
 * Relatório Final do Projeto
 
