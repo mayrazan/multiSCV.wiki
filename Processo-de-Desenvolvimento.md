@@ -9,26 +9,18 @@ Elicitação de Requisitos - concluído
 - Análise de Requisitos
 
 
-Entrada principal: Historias de Usuário
-
-Saídas: Lista de Requisitos / Diagramas / Protótipos de tela / Issues
-
-Ferramentas: GitHub / Astah
-
-Implementação
+- Entrada principal: Historias de Usuário
+- Saídas: Lista de Requisitos / Diagramas / Protótipos de tela / Issues
+- Ferramentas: GitHub / Astah
+- Implementação
 
 
-Entrada principal: Issues
-
-Saídas: Implementação
-
-Ferramentas: Git / GitHub / kodular
-
-Implantação
+- Entrada principal: Issues
+- Saídas: Implementação
+- Ferramentas: Git / GitHub / kodular
+- Implantação
 
 
-Entrada principal: Implementação
-
-Saídas: App em produção / Manual de Implantação / Manual do usuário / Release Notes
-
-Ferramentas: Google Docs / GitHub /Play store
+- Entrada principal: Implementação
+- Saídas: App em produção / Manual de Implantação / Manual do usuário / Release Notes
+- Ferramentas: Google Docs / GitHub /Play store
