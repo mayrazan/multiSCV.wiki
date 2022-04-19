@@ -3,10 +3,10 @@ ATIVIDADES:
 Elicitação de Requisitos - concluído
 
 
-Entrada principal: Brainstorming
-Saídas: Template Story Card / User history / Cards no trello / Github project
-Ferramentas: Google Docs / Discord / Trello / Github
-Análise de Requisitos
+- Entrada principal: Brainstorming
+- Saídas: Template Story Card / User history / Cards no trello / Github project
+- Ferramentas: Google Docs / Discord / Trello / Github
+- Análise de Requisitos
 
 
 Entrada principal: Historias de Usuário
