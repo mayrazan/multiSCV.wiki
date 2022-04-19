@@ -29,7 +29,7 @@ MultiSCV
 * Aplicação em Produção
 * Release Note v1.0
 * Guia de Implantação no Heroku
-* Manuel do Usuário
+* Manual do Usuário
 * Vídeo de demonstração de uso básico
 
 ## Apresentação Final
