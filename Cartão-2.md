@@ -1,21 +1,16 @@
 ## Frente
 
 COMO UM
-________________________________
+administrador
 
 EU QUERO 
-________________________________
-________________________________
+disponibilizar para consulta as cidades de SC, RS e PR
 
 PARA PODER
-________________________________
-________________________________
-________________________________
+realizar a consulta das cidades no app
 
 
 ## Verso
 
 CRITÉRIOS DE ACEITAÇÃO (casos de teste)
-________________________________
-________________________________
-________________________________
+* Ao digitar a cidade descrita na nota fiscal ou na embalagem o funcionário irá saber para qual cidade deverá enviar
