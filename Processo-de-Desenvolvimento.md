@@ -11,7 +11,7 @@
 
 * Entrada principal: Historias de Usuário
 * Saídas: Lista de Requisitos / Diagramas / Protótipos de tela / Issues
-* Ferramentas: GitHub / Astah
+* Ferramentas: GitHub / Lucidchart
 
 
 ### Implementação
