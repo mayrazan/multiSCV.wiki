@@ -30,7 +30,7 @@ MultiSCV
 * [Aplicação em Produção](https://user-images.githubusercontent.com/10380354/164977729-10f4cdd6-b9b2-4c17-b13f-39f0eab7bb79.png)
 * Release Note v1.0
 * Guia de Implantação na PlayStore
-* Manual do Usuário
+* [Manual do Usuário](https://user-images.githubusercontent.com/10380354/164977729-10f4cdd6-b9b2-4c17-b13f-39f0eab7bb79.png)
 * Vídeo de demonstração de uso básico
 
 ## Apresentação Final
