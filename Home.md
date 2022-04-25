@@ -31,7 +31,7 @@ MultiSCV
 * [Release Note v1.0](https://github.com/mayrazan/multiSCV/releases/tag/v1.0)
 * Guia de Implantação na PlayStore
 * [Manual do Usuário](https://user-images.githubusercontent.com/10380354/164977729-10f4cdd6-b9b2-4c17-b13f-39f0eab7bb79.png)
-* Vídeo de demonstração de uso básico
+* [Vídeo de demonstração de uso básico](https://drive.google.com/file/d/1u20e-rCMa53JRCP-6HHjYGmaOwoPlYFm/view?usp=drivesdk)
 
 ## Apresentação Final
 * [PITCH](https://docs.google.com/presentation/d/11gtUyWk4g9a7WiK_qUXdrjsMjgL4q6rXwm3WyCvVZ_k/view?usp=sharing)
