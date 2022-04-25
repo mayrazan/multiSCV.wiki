@@ -29,7 +29,7 @@ MultiSCV
 ## Implantação
 * [Aplicação em Produção](https://play.google.com/store/apps/details?id=io.kodular.huehuebr4289.MultiSCVCidades2)
 * [Release Note v1.0](https://github.com/mayrazan/multiSCV/releases/tag/v1.0)
-* Guia de Implantação na PlayStore
+* [Guia de Implantação na PlayStore](https://drive.google.com/file/d/1uwJLQtkZr3ion8-FTHyF4zazS2w82-GV/view?usp=sharing)
 * [Manual do Usuário](https://user-images.githubusercontent.com/10380354/164977729-10f4cdd6-b9b2-4c17-b13f-39f0eab7bb79.png)
 * [Vídeo de demonstração de uso básico](https://drive.google.com/file/d/1u20e-rCMa53JRCP-6HHjYGmaOwoPlYFm/view?usp=drivesdk)
 
