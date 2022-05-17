@@ -35,4 +35,4 @@ MultiSCV
 
 ## Apresentação Final
 * [PITCH](https://docs.google.com/presentation/d/11gtUyWk4g9a7WiK_qUXdrjsMjgL4q6rXwm3WyCvVZ_k/view?usp=sharing)
-* SLIDES
+* [SLIDES](https://docs.google.com/presentation/d/1vNq7tgJovfZ95EP6gnR7lQHM6S4Co4uVA0sXC-bMPjs/view?usp=sharing)
